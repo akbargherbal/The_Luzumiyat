@@ -1,0 +1,12 @@
+{
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "image": "sample/page_115_(101).png",
+  "prompt": "poem",
+  "prompt_version": "poem-v1",
+  "run_tag": "sample101",
+  "started_at": "2026-12-25T11:33:34.485421+00:00",
+  "status": "error",
+  "error": "timeout/connection after 300.3s: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out. (read timeout=300)",
+  "status_code": null,
+  "key": "sample101__nvidia__nemotron-3-nano-omni-30b-a3b-reasoning__poem-v1"
+}

@@ -24,6 +24,7 @@
       "type": "object",
       "properties": {
         "رقم_البيت": { "type": "integer", "minimum": 1 },
+        "يشمل_الأبيات": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "minItems": 2 },
         "البيت": {
           "type": "object",
           "properties": {
@@ -63,7 +64,7 @@
         "خاتمة": { "type": "string" },
         "يتبع": { "type": "boolean" }
       },
-      "required": ["رقم_صفحة_PDF", "رقم_الصفحة", "نوع_الصفحة", "الأبيات"],
+      "required": ["رقم_صفحة_PDF", "رقم_الصفحة", "نوع_الصفحة", "العنوان", "الأبيات"],
       "additionalProperties": false
     },
     "text_page": {

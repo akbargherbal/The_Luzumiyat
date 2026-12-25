@@ -1,0 +1,25 @@
+{
+  "poem": {
+    "model": null,
+    "fallbacks": []
+  },
+  "text": {
+    "model": null,
+    "fallbacks": []
+  },
+  "review": {
+    "model": null,
+    "fallbacks": []
+  },
+  "params": {
+    "poem_max_tokens": 6000,
+    "text_max_tokens": 5000,
+    "review_max_tokens": 6000,
+    "temperature": 0.0,
+    "dpi": 150,
+    "read_timeout": 300,
+    "workers": 3,
+    "batch_size": 20,
+    "attempts_per_model": 2
+  }
+}
