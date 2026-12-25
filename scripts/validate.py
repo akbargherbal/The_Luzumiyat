@@ -255,23 +255,35 @@ def validate_record(rec: dict, cfg_rec: dict | None = None, *, model_stage: bool
                     warnings.append(f"تسلسل أرقام الأبيات غير متتابع: {a} ثم {b}")
             if len(set(numbers)) != len(numbers):
                 errors.append("أرقام أبيات مكررة داخل الصفحة")
+        # الأبيات المشمولة بشرح مجموعة سابقة (يشمل_الأبيات) لا يُشترط أن يكون لها شرح مستقل.
+        page_nums = {n for n in numbers if n is not None}
+        group_covered: set[int] = set()
+        last_covered = False
         for i, v in enumerate(verses):
+            num = v.get("رقم_البيت")
             b = v.get("البيت", {})
             if not b.get("الشطر_الأول") or not b.get("الشطر_الثاني"):
                 errors.append(f"الأبيات[{i}]: شطر فارغ")
-            if not any(k in v for k in ("الشرح_اللغوي", "المعنى", "الشاهد_الشعري", "الشواهد_الشعرية")):
+            incl_here = v.get("يشمل_الأبيات") or []
+            own_group = bool(incl_here) and num in incl_here
+            covered = num in group_covered or own_group
+            if not covered and not any(k in v for k in ("الشرح_اللغوي", "المعنى", "الشاهد_الشعري", "الشواهد_الشعرية")):
                 warnings.append(f"الأبيات[{i}]: لا شرح ولا معنى (قد يكون بيتًا بلا شرح؟)")
-        if verses and "المعنى" not in verses[-1] and not any(k in verses[-1] for k in ("الشرح_اللغوي",)):
+            # تسجيل التغطية للبيت الحالي وما يليه من مجموعة
+            if incl_here:
+                if num != incl_here[0]:
+                    warnings.append(f"الأبيات[{i}]: يشمل_الأبيات {incl_here} لا يبدأ برقم البيت {num}")
+                if incl_here[-1] - incl_here[0] + 1 != len(incl_here):
+                    warnings.append(f"الأبيات[{i}]: يشمل_الأبيات غير متتابع {incl_here}")
+                missing = [x for x in incl_here if x not in page_nums]
+                if missing:
+                    warnings.append(f"الأبيات[{i}]: يشمل_الأبيات يشير إلى أرقام غير ظاهرة في الصفحة: {missing}")
+                group_covered.update(incl_here)
+            last_covered = covered
+        if verses and not last_covered and not any(k in verses[-1] for k in ("الشرح_اللغوي", "المعنى")):
             warnings.append("البيت الأخير بلا شرح ولا معنى")
         if not verses and not rec.get("استكمال_من_السابقة"):
             warnings.append("صفحة لزومية بلا أبيات وبلا استكمال")
-        for i, v in enumerate(verses):
-            incl = v.get("يشمل_الأبيات")
-            if incl:
-                if v.get("رقم_البيت") != incl[0]:
-                    warnings.append(f"الأبيات[{i}]: يشمل_الأبيات {incl} لا يبدأ برقم البيت {v.get('رقم_البيت')}")
-                if incl[-1] - incl[0] + 1 != len(incl):
-                    warnings.append(f"الأبيات[{i}]: يشمل_الأبيات غير متتابع {incl}")
     elif typ in ("مقدمة_المحقق", "مقدمة_المؤلف", "فهرس", "نشرة_ناشر"):
         txt = rec.get("النص", "")
         if len(txt.strip()) < 10:

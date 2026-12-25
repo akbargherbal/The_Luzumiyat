@@ -146,6 +146,8 @@ def extract_page(
     max_tokens = args.max_tokens or (args.poem_max_tokens if is_poem else args.text_max_tokens)
 
     t_start = time.time()
+    if abort_event.is_set():
+        return {"pdf_page": pdf_page, "status": "aborted", "attempts": []}
     try:
         img_path = render_page(pdf_page, dpi=args.dpi, force=args.force_render)
     except Exception as e:  # noqa: BLE001
@@ -397,13 +399,13 @@ def main() -> None:
             return False
         e = state["pages"][str(p)]
         st = e.get("status")
-        if st in ("done", "done_warn") and not args.retry_warn:
+        if st == "done":
             return False
-        if st == "failed" and not args.retry_failed:
-            return False
-        if st in ("pending", "failed", "in_progress"):
-            return True
-        return False
+        if st == "done_warn":
+            return bool(args.retry_warn)
+        if st == "failed":
+            return bool(args.retry_failed)
+        return st in ("pending", "in_progress")
 
     candidates = [p for p in pages if is_candidate(p)]
     if args.limit:

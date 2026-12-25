@@ -9,5 +9,8 @@ __pycache__/
 work/
 tmp/
 
+# live probe log (written by scripts/probe_nvidia.py --loop)
+benchmark/probe.log
+
 # OS
 .DS_Store

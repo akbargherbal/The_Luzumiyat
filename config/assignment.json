@@ -1,15 +1,28 @@
 {
+  "backend": "nvidia",
+  "note": "المصدر الوحيد المعتمد هو NVIDIA Free Endpoint. الاختيار أدناه مبدئي إلى أن تُستأنف خدمة الصور وتُجرى المقارنة على صفحة العينة.",
   "poem": {
-    "model": null,
-    "fallbacks": []
+    "model": "qwen/qwen4-35b-a3b",
+    "fallbacks": [
+      "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "thinkingmachines/inkling-2-mini"
+    ]
   },
   "text": {
-    "model": null,
-    "fallbacks": []
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "fallbacks": [
+      "qwen/qwen4-35b-a3b",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "thinkingmachines/inkling-2-mini"
+    ]
   },
   "review": {
-    "model": null,
-    "fallbacks": []
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "fallbacks": [
+      "qwen/qwen4-35b-a3b",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    ]
   },
   "params": {
     "poem_max_tokens": 6000,
