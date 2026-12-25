@@ -10,6 +10,7 @@
 - منذ **19 ديسمبر 2026** تعاني خدمة NVIDIA المجانية للمدخلات البصرية من عطل: **كل طلب يحتوي صورة (أو فيديو) يرجع `HTTP 503`** برسالة `content safety screening is temporarily unavailable`، بينما الطلبات النصية تعمل.
 - أكد فريق NVIDIA في [منتدى المطورين](https://forums.developer.nvidia.com/t/all-vision-models-return-503-content-safety-screening-is-temporarily-unavailable-text-works/393346) أن المشكلة معروفة وأن الفريق يعمل عليها، دون موعد محدد للإصلاح (تزامنًا مع العطل).
 - ينطبق العطل على `integrate.api.nvidia.com` وعلى [build.nvidia.com](https://build.nvidia.com) وعلى عدة نماذج في آن واحد (Qwen4، Nemotron 3.5 Super VL، Nemotron 3 Nano Omni، Inkling...)، مهما كان حجم الصورة أو مصدرها. تفاصيل المراجع في [`docs/MODELS.md`](docs/MODELS.md).
+- نقطة NVIDIA المنفصلة `nemotron-3.5-parse` (تحليل مستندات) جرّبت أيضًا ولم تستجب خلال المهلة (حتى الطلب الناقص)، فهي ليست بديلًا حاليًا.
 - **الأثر على المشروع:** لم يبدأ استخراج المحتوى بعد؛ المنجز حاليًا هو 19 صفحة `placeholder` + كامل خط الأنابيب (كودًا واختبارات جافة) + خريطة الصفحات + المخطط. لا تُستهلك أي حصة أو رصيد لأن الطلبات ترفض فورًا.
 - **المراقبة والاستئناف التلقائي:**
   ```bash
