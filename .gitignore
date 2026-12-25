@@ -1,0 +1,13 @@
+# build / runtime
+__pycache__/
+*.pyc
+.venv/
+.env
+*.swp
+
+# rendered pages and scratch files (regenerable from luzoom.pdf)
+work/
+tmp/
+
+# OS
+.DS_Store

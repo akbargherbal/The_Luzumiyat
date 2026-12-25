@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "total_models": 90,
+    "query": "",
+    "sort_by": {
+      "selected_label": "Most Popular",
+      "selected_value": "weightPopular:DESC",
+      "options": [
+        { "label": "Select item", "value": "" },
+        { "label": "Most Recent", "value": "dateCreated:DESC" },
+        { "label": "Most Popular", "value": "weightPopular:DESC" },
+        { "label": "Most Downloaded", "value": "weightDownloaded:DESC" },
+        { "label": "Alphabetical (A-Z)", "value": "name:ASC" },
+        { "label": "Alphabetical (Z-A)", "value": "name:DESC" }
+      ]
+    },
+    "pagination": {
+      "current_page": 1,
+      "total_pages": 4,
+      "page_size": 24,
+      "page_size_options": [12, 24, 48, 96]
+    }
+  },
+  "models": [
+    {
+      "name": "nemotron-3.5-super-vl-120b-a12b",
+      "slug": "nemotron-3.5-super-vl-120b-a12b",
+      "url": "/nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Nemotron 3.5 Super early-access reasoning model for agentic, coding, tool-calling, and multimodal workloads",
+      "labels": ["Agent", "MoE", "Multimodal", "Reasoning", "Long Context"],
+      "metrics": {
+        "downloads_30d": "39K",
+        "api_calls_30d": "502M",
+        "last_updated_relative": "2mo",
+        "last_updated_date": "October 15, 2026"
+      }
+    },
+    {
+      "name": "nemotron-3-ultra-550b-a55b",
+      "slug": "nemotron-3-ultra-550b-a55b",
+      "url": "/nvidia/nemotron-3-ultra-550b-a55b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable", "Free Endpoint"],
+      "description": "Open, efficient hybrid Mamba-Transformer MoE with 1M context, excelling in agentic reasoning, coding, planning, tool calling, and more",
+      "labels": ["Agent", "MoE", "Frontier", "Reasoning", "Long Context"],
+      "metrics": {
+        "downloads_30d": "234K",
+        "api_calls_30d": "465M",
+        "last_updated_relative": "6mo",
+        "last_updated_date": "June 4, 2026"
+      }
+    },
+    {
+      "name": "nemotron-3.5-lightning-30b-a3b",
+      "slug": "nemotron-3.5-lightning-30b-a3b",
+      "url": "/nvidia/nemotron-3.5-lightning-30b-a3b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable", "Free Endpoint"],
+      "description": "Fastest 30B A3B MoE model with leading domain accuracy for specialized agentic tasks",
+      "labels": ["Customization", "Open", "Text-to-Text", "Long-running agents"],
+      "metrics": {
+        "downloads_30d": "512K",
+        "api_calls_30d": "301M",
+        "last_updated_relative": "4mo",
+        "last_updated_date": "August 11, 2026"
+      }
+    },
+    {
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "url": "/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable", "Free Endpoint"],
+      "description": "Nemotron 3 Nano Omni is an omni-modal reasoning model that understands images, video, speech, text.",
+      "labels": ["Image-to-Text", "VLM", "Video", "Omni", "OCR"],
+      "metrics": {
+        "downloads_30d": "65K",
+        "api_calls_30d": "89M",
+        "last_updated_relative": "8mo",
+        "last_updated_date": "April 28, 2026"
+      }
+    },
+    {
+      "name": "minimax-m3.1-flash",
+      "slug": "minimax-m3.1-flash",
+      "url": "/minimaxai/minimax-m3.1-flash",
+      "publisher": {
+        "name": "Minimaxai",
+        "handle": "minimaxai",
+        "url": "/minimaxai",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "MiniMax-M3.1-Flash is a native multimodal mixture-of-experts model for coding, agentic workflows, computer use, and cybersecurity.",
+      "labels": ["coding", "text-to-text", "reasoning"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "83M",
+        "last_updated_relative": "2mo",
+        "last_updated_date": "October 21, 2026"
+      }
+    },
+    {
+      "name": "laguna-xs-2.1",
+      "slug": "laguna-xs-2.1",
+      "url": "/poolside/laguna-xs-2.1",
+      "publisher": {
+        "name": "Poolside",
+        "handle": "poolside",
+        "url": "/poolside",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Efficient 33B MoE for local, long-horizon agentic coding and terminal tasks",
+      "labels": ["Agentic AI", "Coding", "Reasoning", "Tool Use"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "81M",
+        "last_updated_relative": "5mo",
+        "last_updated_date": "July 16, 2026"
+      }
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "slug": "qwen4-35b-a3b",
+      "url": "/qwen/qwen4-35b-a3b",
+      "publisher": {
+        "name": "Qwen",
+        "handle": "qwen",
+        "url": "/qwen",
+        "verified": false
+      },
+      "badges": [],
+      "description": "Alibaba Qwen 4-35B-A3B is a vision-language model developed by the Qwen Team at Alibaba for reasoning, coding, visual understanding, and long-horizon agentic tasks.",
+      "labels": [],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "39M",
+        "last_updated_relative": "10d",
+        "last_updated_date": "December 15, 2026"
+      }
+    },
+    {
+      "name": "nemotron-3.5-embed-8b",
+      "slug": "nemotron-3_5-embed-8b",
+      "url": "/nvidia/nemotron-3_5-embed-8b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable"],
+      "description": "8B multimodal embedding model for text and document-image retrieval in RAG applications.",
+      "labels": ["Nemotron Retriever", "Agentic Retrieval", "Text-to-Embedding", "Retrieval Augmented Generation"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "20M",
+        "last_updated_relative": "2mo",
+        "last_updated_date": "October 21, 2026"
+      }
+    },
+    {
+      "name": "Inkling 2 Small",
+      "slug": "inkling-2-small",
+      "url": "/thinkingmachines/inkling-2-small",
+      "publisher": {
+        "name": "Thinkingmachines",
+        "handle": "thinkingmachines",
+        "url": "/thinkingmachines",
+        "verified": true
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Inkling 2 Small is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
+      "labels": ["moe", "conversational", "image-text-to-text"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "15M",
+        "last_updated_relative": "22d",
+        "last_updated_date": "December 3, 2026"
+      }
+    },
+    {
+      "name": "riva-translate-4b-instruct-v2",
+      "slug": "riva-translate-4b-instruct-v2",
+      "url": "/nvidia/riva-translate-4b-instruct-v2",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Translation model in 37 languages with few-shots example prompts capability.",
+      "labels": ["nvidia nim", "neural machine translation", "Text Translation"],
+      "metrics": {
+        "downloads_30d": "16K",
+        "api_calls_30d": "13M",
+        "last_updated_relative": "5mo",
+        "last_updated_date": "July 27, 2026"
+      }
+    },
+    {
+      "name": "Inkling 2 Mini",
+      "slug": "inkling-2-mini",
+      "url": "/thinkingmachines/inkling-2-mini",
+      "publisher": {
+        "name": "Thinkingmachines",
+        "handle": "thinkingmachines",
+        "url": "/thinkingmachines",
+        "verified": true
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
+      "labels": ["moe", "conversational", "image-text-to-text"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "12M",
+        "last_updated_relative": "15d",
+        "last_updated_date": "December 9, 2026"
+      }
+    },
+    {
+      "name": "llama-3.1-nemotron-safety-guard-8b-v3",
+      "slug": "llama-3_1-nemotron-safety-guard-8b-v3",
+      "url": "/nvidia/llama-3_1-nemotron-safety-guard-8b-v3",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Leading multilingual content safety model for enhancing the safety and moderation capabilities of LLMs",
+      "labels": ["content moderation", "llm safety", "multilingual guard model", "multilingual content safety", "nemoguard"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "8M",
+        "last_updated_relative": "1y",
+        "last_updated_date": "October 28, 2025"
+      }
+    },
+    {
+      "name": "nemotron-3.5-parse",
+      "slug": "nemotron-3.5-parse",
+      "url": "/nvidia/nemotron-3.5-parse",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable"],
+      "description": "Extract text, tables, and document layout from page images.",
+      "labels": ["text and table extraction", "document parsing"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "6M",
+        "last_updated_relative": "2mo",
+        "last_updated_date": "October 23, 2026"
+      }
+    },
+    {
+      "name": "ising-calibration-1.5-31b",
+      "slug": "ising-calibration-1.5-31b",
+      "url": "/nvidia/ising-calibration-1.5-31b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable", "Free Endpoint"],
+      "description": "NVIDIA-Ising-Calibration-1.5 is a dense multimodal vision-language model built on Gemma 4 31B. It analyzes quantum computing calibration experiment plots and generates structured technical text.",
+      "labels": ["Quantum Computing", "Calibration", "NVIDIA NIM", "Vision Language Model"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "4M",
+        "last_updated_relative": "5mo",
+        "last_updated_date": "July 23, 2026"
+      }
+    },
+    {
+      "name": "Perplexity Decider v1.3",
+      "slug": "pplx-decider-v1-3",
+      "url": "/perplexity-ai/pplx-decider-v1-3",
+      "publisher": {
+        "name": "Perplexity-ai",
+        "handle": "perplexity-ai",
+        "url": "/perplexity-ai",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Structured decisions and probabilities for text classification, routing, and scoring.",
+      "labels": ["Classification", "Routing", "Scoring"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "4M",
+        "last_updated_relative": "16d",
+        "last_updated_date": "December 9, 2026"
+      }
+    },
+    {
+      "name": "nemotron-3.5-rerank-8b",
+      "slug": "nemotron-3_5-rerank-8b",
+      "url": "/nvidia/nemotron-3_5-rerank-8b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Downloadable"],
+      "description": "8B multimodal reranking model that scores how relevant a text or document-image passage is to a query.",
+      "labels": ["Nemotron Retriever", "reranking", "Retrieval Augmented Generation"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "4M",
+        "last_updated_relative": "2mo",
+        "last_updated_date": "October 21, 2026"
+      }
+    },
+    {
+      "name": "gliner2-pii",
+      "slug": "gliner2-pii",
+      "url": "/fastino/gliner2-pii",
+      "publisher": {
+        "name": "Fastino",
+        "handle": "fastino",
+        "url": "/fastino",
+        "verified": true
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Extract PII character spans and confidence scores with the Fastino GLiNER2 privacy filter.",
+      "labels": ["Entity Extraction", "PII Detection"],
+      "metrics": {
+        "downloads_30d": null,
+        "api_calls_30d": "2M",
+        "last_updated_relative": "1mo",
+        "last_updated_date": "November 20, 2026"
+      }
+    },
+    {
+      "name": "NVIDIA Nemotron 3.5 Decision 8B",
+      "slug": "nemotron-3.5-decision-8b",
+      "url": "/nvidia/nemotron-3.5-decision-8b",
+      "publisher": {
+        "name": "NVIDIA",
+        "handle": "nvidia",
+        "url": "/nvidia",
+        "verified": false
+      },
+      "badges": ["Free Endpoint"],
+      "description": "Structured decisions and probabilities for text classification, routing, and scoring.",
+      "labels": ["Classification", "Routing", "Scoring"],
+      "metrics": {
+        "downloads_30d": "7K",
+        "api_calls_30d": "2M",
+        "last_updated_relative": "9d",
+        "last_updated_date": "December 15, 2026"
+      }
+    },
+    {
+      "name": "evo2-40b-forward",
+      "slug": "evo2-40b-forward",
+      "url": "/arc/evo2-40b-forward",
+      "publisher": {
+        "name": "Arc",
+        "handle": "arc",
+        "url": "/arc",
+        "verified": true
+      },
+      "badges": ["Downloadable"],
+      "description": "Evo 2 is a biological foundation model that is able to integrate information over long genomic sequences while retaining sensitivity to single-nucleotide changes.",
+      "labels": ["DNA Generation", "biology", "nim", "Bionemo", "Drug Discovery"],
+      "metrics": {
+        "downloads_30d": "24K",
+        "api_calls_30d": "2M",
+        "last_updated_relative": "1y",
+        "last_updated_date": "December 1, 2025"
+      }
+    }
+  ]
+}
+

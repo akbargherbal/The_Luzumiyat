@@ -1,0 +1,582 @@
+{
+  "metadata": {
+    "source": "GET https://integrate.api.nvidia.com/v1/models (account) + nvidia_free_models.json",
+    "total": 33,
+    "probe_note": "نتائج الفحص الأولية؛ تُحدَّث بعد اختبار الصور الكامل"
+  },
+  "models": [
+    {
+      "id": "minimaxai/minimax-m3.1-flash",
+      "publisher": "minimaxai",
+      "name": "minimax-m3.1-flash",
+      "kind": "vlm",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "coding",
+        "text-to-text",
+        "reasoning"
+      ],
+      "description": "MiniMax-M3.1-Flash is a native multimodal mixture-of-experts model for coding, agentic workflows, computer use, and cybersecurity.",
+      "api_meta": {},
+      "probe_status": "hanging",
+      "probe_notes": "نص وصورة: لا رد خلال 70–200s",
+      "note": "MiniMax M3.1 Flash (multimodal MoE)"
+    },
+    {
+      "id": "nvidia/ising-calibration-1.5-31b",
+      "publisher": "nvidia",
+      "name": "ising-calibration-1.5-31b",
+      "kind": "vlm",
+      "free_endpoint": true,
+      "badges": [
+        "Downloadable",
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Quantum Computing",
+        "Calibration",
+        "NVIDIA NIM",
+        "Vision Language Model"
+      ],
+      "description": "NVIDIA-Ising-Calibration-1.5 is a dense multimodal vision-language model built on Gemma 4 31B. It analyzes quantum computing calibration experiment plots and generates structured technical text.",
+      "api_meta": {},
+      "probe_status": "degraded",
+      "probe_notes": "400 DEGRADED function cannot be invoked",
+      "note": "Ising Calibration 1.5 31B (VLM متخصص)"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "publisher": "nvidia",
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "kind": "vlm",
+      "free_endpoint": true,
+      "badges": [
+        "Downloadable",
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Image-to-Text",
+        "VLM",
+        "Video",
+        "Omni",
+        "OCR"
+      ],
+      "description": "Nemotron 3 Nano Omni is an omni-modal reasoning model that understands images, video, speech, text.",
+      "api_meta": {},
+      "probe_status": "pending-image",
+      "probe_notes": "نص: 0.5s (reasoning)؛ اختبار الصورة بزمن أطول جارٍ",
+      "note": "Nemotron 3 Nano Omni 30B A3B (Omni, OCR, reasoning)"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "publisher": "nvidia",
+      "name": "nemotron-3.5-super-vl-120b-a12b",
+      "kind": "vlm",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Agent",
+        "MoE",
+        "Multimodal",
+        "Reasoning",
+        "Long Context"
+      ],
+      "description": "Nemotron 3.5 Super early-access reasoning model for agentic, coding, tool-calling, and multimodal workloads",
+      "api_meta": {},
+      "probe_status": "http-503-image",
+      "probe_notes": "صورة: 503 content safety screening temporarily unavailable",
+      "note": "Nemotron 3.5 Super VL 120B A12B (VLM, reasoning)"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "publisher": "thinkingmachines",
+      "name": "Inkling 2 Mini",
+      "kind": "vlm",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "moe",
+        "conversational",
+        "image-text-to-text"
+      ],
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
+      "api_meta": {},
+      "probe_status": "http-503-image",
+      "probe_notes": "صورة: 503 safety screening unavailable؛ نص: 2.5s (reasoning)",
+      "note": "Inkling 2 Mini (image-text-to-text)"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "publisher": "thinkingmachines",
+      "name": "Inkling 2 Small",
+      "kind": "vlm",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "moe",
+        "conversational",
+        "image-text-to-text"
+      ],
+      "description": "Inkling 2 Small is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
+      "api_meta": {},
+      "probe_status": "hanging",
+      "probe_notes": "نص وصورة: لا رد خلال 70–200s",
+      "note": "Inkling 2 Small (image-text-to-text)"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "publisher": "moonshotai",
+      "name": "kimi-k3.1-pro",
+      "kind": "vlm",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {
+        "context_window": 1048576,
+        "model_type": "vlm",
+        "supports_structured_output": true,
+        "supports_thinking": true,
+        "supports_tools": true
+      },
+      "probe_status": "hanging",
+      "probe_notes": "نص وصورة: لا رد خلال 70–200s",
+      "note": "Kimi K3.1 Pro (VLM, 1M ctx, structured output, thinking)"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "publisher": "qwen",
+      "name": "Qwen4-35B-A3B",
+      "kind": "vlm",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "Alibaba Qwen 4-35B-A3B is a vision-language model developed by the Qwen Team at Alibaba for reasoning, coding, visual understanding, and long-horizon agentic tasks.",
+      "api_meta": {
+        "context_window": 1048576,
+        "model_type": "vlm",
+        "supports_structured_output": true,
+        "supports_thinking": true,
+        "supports_tools": true
+      },
+      "probe_status": "pending-image",
+      "probe_notes": "نص فقط: 2.3s (reasoning)؛ اختبار الصورة جارٍ",
+      "note": "Qwen4 35B-A3B (VLM, 1M ctx, structured output) — غير موسوم Free Endpoint في القائمة لكنه ظاهر في API الحساب"
+    },
+    {
+      "id": "google/gemma-3-12b-it",
+      "publisher": "google",
+      "name": "gemma-3-12b-it",
+      "kind": "vlm?",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "http-404",
+      "probe_notes": "404 Function not found for account",
+      "note": "Gemma 3 12B IT"
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "publisher": "google",
+      "name": "gemma-3-4b-it",
+      "kind": "vlm?",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "http-404",
+      "probe_notes": "404 Function not found for account",
+      "note": "Gemma 3 4B IT"
+    },
+    {
+      "id": "nvidia/cosmos-reason2-8b",
+      "publisher": "nvidia",
+      "name": "cosmos-reason2-8b",
+      "kind": "vlm?",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "http-404",
+      "probe_notes": "404 Function not found for account",
+      "note": "Cosmos Reason2 8B"
+    },
+    {
+      "id": "stepfun-ai/step-5-preview",
+      "publisher": "stepfun-ai",
+      "name": "step-5-preview",
+      "kind": "vlm?",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "hanging",
+      "probe_notes": "نص وصورة: لا رد خلال 70–200s",
+      "note": "Step 5 Preview"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "publisher": "z-ai",
+      "name": "glm-5.3-flash",
+      "kind": "vlm?",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "http-502",
+      "probe_notes": "نص: 502 Bad Gateway؛ صورة: مهلة",
+      "note": "GLM 5.3 Flash"
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "publisher": "nvidia",
+      "name": "nemotron-3-ultra-550b-a55b",
+      "kind": "text",
+      "free_endpoint": true,
+      "badges": [
+        "Downloadable",
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Agent",
+        "MoE",
+        "Frontier",
+        "Reasoning",
+        "Long Context"
+      ],
+      "description": "Open, efficient hybrid Mamba-Transformer MoE with 1M context, excelling in agentic reasoning, coding, planning, tool calling, and more",
+      "api_meta": {},
+      "probe_status": "untested",
+      "probe_notes": "",
+      "note": "Nemotron 3 Ultra 550B A55B (نصي/وكيل، 1M ctx)"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "publisher": "nvidia",
+      "name": "nemotron-3.5-lightning-30b-a3b",
+      "kind": "text",
+      "free_endpoint": true,
+      "badges": [
+        "Downloadable",
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Customization",
+        "Open",
+        "Text-to-Text",
+        "Long-running agents"
+      ],
+      "description": "Fastest 30B A3B MoE model with leading domain accuracy for specialized agentic tasks",
+      "api_meta": {},
+      "probe_status": "text-ok-no-vision",
+      "probe_notes": "نص: 0.3s (reasoning)؛ الصورة: 400 multimodal not enabled",
+      "note": "Nemotron 3.5 Lightning 30B A3B (نصي فقط حسب الاختبار)"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-bolt-e4b",
+      "publisher": "nvidia",
+      "name": "nemotron-3.5-bolt-e4b",
+      "kind": "text",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "hanging",
+      "probe_notes": "لا رد خلال 70s",
+      "note": "Nemotron 3.5 Bolt E4B"
+    },
+    {
+      "id": "fastino/gliner2-pii",
+      "publisher": "fastino",
+      "name": "gliner2-pii",
+      "kind": "extraction",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Entity Extraction",
+        "PII Detection"
+      ],
+      "description": "Extract PII character spans and confidence scores with the Fastino GLiNER2 privacy filter.",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "استخراج PII"
+    },
+    {
+      "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "publisher": "nvidia",
+      "name": "llama-3.1-nemotron-safety-guard-8b-v3",
+      "kind": "safety",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "content moderation",
+        "llm safety",
+        "multilingual guard model",
+        "multilingual content safety",
+        "nemoguard"
+      ],
+      "description": "Leading multilingual content safety model for enhancing the safety and moderation capabilities of LLMs",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "فحص سلامة"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-decision-8b",
+      "publisher": "nvidia",
+      "name": "NVIDIA Nemotron 3.5 Decision 8B",
+      "kind": "classifier",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Classification",
+        "Routing",
+        "Scoring"
+      ],
+      "description": "Structured decisions and probabilities for text classification, routing, and scoring.",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تصنيف/توجيه"
+    },
+    {
+      "id": "nvidia/riva-translate-4b-instruct-v2",
+      "publisher": "nvidia",
+      "name": "riva-translate-4b-instruct-v2",
+      "kind": "translation",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "nvidia nim",
+        "neural machine translation",
+        "Text Translation"
+      ],
+      "description": "Translation model in 37 languages with few-shots example prompts capability.",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "ترجمة"
+    },
+    {
+      "id": "poolside/laguna-xs-2.1",
+      "publisher": "poolside",
+      "name": "laguna-xs-2.1",
+      "kind": "text-coding",
+      "free_endpoint": true,
+      "badges": [
+        "Free Endpoint"
+      ],
+      "labels": [
+        "Agentic AI",
+        "Coding",
+        "Reasoning",
+        "Tool Use"
+      ],
+      "description": "Efficient 33B MoE for local, long-horizon agentic coding and terminal tasks",
+      "api_meta": {},
+      "probe_status": "untested",
+      "probe_notes": "",
+      "note": "Laguna XS 2.1 (برمجة/وكلاء)"
+    },
+    {
+      "id": "bigcode/starcoder2-15b",
+      "publisher": "bigcode",
+      "name": "starcoder2-15b",
+      "kind": "text-code",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "إكمال كود"
+    },
+    {
+      "id": "nvidia/ai-synthetic-video-detector",
+      "publisher": "nvidia",
+      "name": "ai-synthetic-video-detector",
+      "kind": "detector",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "كشف فيديو"
+    },
+    {
+      "id": "nvidia/embed-qa-4",
+      "publisher": "nvidia",
+      "name": "embed-qa-4",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين"
+    },
+    {
+      "id": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "publisher": "nvidia",
+      "name": "llama-3.1-nemoguard-8b-topic-control",
+      "kind": "safety",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "فحص موضوعات"
+    },
+    {
+      "id": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
+      "publisher": "nvidia",
+      "name": "llama-3.2-nemoretriever-1b-vlm-embed-v1",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين مستندات/صور"
+    },
+    {
+      "id": "nvidia/llama-3.2-nv-embedqa-1b-v1",
+      "publisher": "nvidia",
+      "name": "llama-3.2-nv-embedqa-1b-v1",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-embed-1b",
+      "publisher": "nvidia",
+      "name": "nemotron-3.5-embed-1b",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-embed-8b",
+      "publisher": "nvidia",
+      "name": "nemotron-3.5-embed-8b",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [
+        "Downloadable"
+      ],
+      "labels": [
+        "Nemotron Retriever",
+        "Agentic Retrieval",
+        "Text-to-Embedding",
+        "Retrieval Augmented Generation"
+      ],
+      "description": "8B multimodal embedding model for text and document-image retrieval in RAG applications.",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين"
+    },
+    {
+      "id": "nvidia/nv-embedqa-mistral-7b-v2",
+      "publisher": "nvidia",
+      "name": "nv-embedqa-mistral-7b-v2",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين"
+    },
+    {
+      "id": "nvidia/nvclip",
+      "publisher": "nvidia",
+      "name": "nvclip",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين صور"
+    },
+    {
+      "id": "perplexity-ai/pplx-decider-v1.3",
+      "publisher": "perplexity-ai",
+      "name": "pplx-decider-v1.3",
+      "kind": "classifier",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تصنيف/توجيه"
+    },
+    {
+      "id": "snowflake/arctic-embed-l",
+      "publisher": "snowflake",
+      "name": "arctic-embed-l",
+      "kind": "embedding",
+      "free_endpoint": false,
+      "badges": [],
+      "labels": [],
+      "description": "",
+      "api_meta": {},
+      "probe_status": "n/a",
+      "probe_notes": "",
+      "note": "تضمين"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/akbargherbal/The_Luzumiyat/schema/page.schema.json",
+  "title": "صفحة من كتاب شرح لزوم ما لا يلزم — الجزء الأول",
+  "description": "مخطط موحّد لصفحات الكتاب: lzومية (شعر + شرح)، صفحة نثرية (مقدمة/فهرس/نشرة)، أو placeholder لصفحة غير محتوى.",
+  "oneOf": [
+    { "$ref": "#/$defs/poem_page" },
+    { "$ref": "#/$defs/text_page" },
+    { "$ref": "#/$defs/placeholder_page" }
+  ],
+  "$defs": {
+    "pdf_page": { "type": "integer", "minimum": 1, "maximum": 412 },
+    "witness": {
+      "type": "object",
+      "properties": {
+        "القائل": { "type": ["string", "null"] },
+        "الشطر_الأول": { "type": "string", "minLength": 1 },
+        "الشطر_الثاني": { "type": "string", "minLength": 1 }
+      },
+      "required": ["الشطر_الأول", "الشطر_الثاني"],
+      "additionalProperties": true
+    },
+    "verse": {
+      "type": "object",
+      "properties": {
+        "رقم_البيت": { "type": "integer", "minimum": 1 },
+        "البيت": {
+          "type": "object",
+          "properties": {
+            "الشطر_الأول": { "type": "string", "minLength": 1 },
+            "الشطر_الثاني": { "type": "string", "minLength": 1 }
+          },
+          "required": ["الشطر_الأول", "الشطر_الثاني"],
+          "additionalProperties": false
+        },
+        "الشرح_اللغوي": { "type": "string" },
+        "الشاهد_الشعري": { "$ref": "#/$defs/witness" },
+        "الشواهد_الشعرية": { "type": "array", "items": { "$ref": "#/$defs/witness" } },
+        "المعنى": { "type": "string" }
+      },
+      "required": ["رقم_البيت", "البيت"],
+      "additionalProperties": false
+    },
+    "poem_page": {
+      "type": "object",
+      "properties": {
+        "رقم_صفحة_PDF": { "$ref": "#/$defs/pdf_page" },
+        "رقم_الصفحة": { "type": ["integer", "null"] },
+        "نوع_الصفحة": { "const": "لزومية" },
+        "العنوان": { "type": ["string", "null"] },
+        "أقسام": { "type": "array", "items": { "type": "string" } },
+        "مدخل": { "type": "string" },
+        "استكمال_من_السابقة": {
+          "type": ["object", "null"],
+          "properties": {
+            "الشرح_اللغوي": { "type": "string" },
+            "الشاهد_الشعري": { "$ref": "#/$defs/witness" },
+            "المعنى": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "الأبيات": { "type": "array", "items": { "$ref": "#/$defs/verse" } },
+        "خاتمة": { "type": "string" },
+        "يتبع": { "type": "boolean" }
+      },
+      "required": ["رقم_صفحة_PDF", "رقم_الصفحة", "نوع_الصفحة", "الأبيات"],
+      "additionalProperties": false
+    },
+    "text_page": {
+      "type": "object",
+      "properties": {
+        "رقم_صفحة_PDF": { "$ref": "#/$defs/pdf_page" },
+        "رقم_الصفحة": { "type": ["integer", "null"] },
+        "ترقيم_مطبوع": { "type": ["string", "null"] },
+        "نوع_الصفحة": { "enum": ["مقدمة_المحقق", "مقدمة_المؤلف", "فهرس", "نشرة_ناشر"] },
+        "العنوان": { "type": ["string", "null"] },
+        "النص": { "type": "string", "minLength": 1 },
+        "الحواشي": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["رقم_صفحة_PDF", "رقم_الصفحة", "نوع_الصفحة", "النص"],
+      "additionalProperties": false
+    },
+    "placeholder_page": {
+      "type": "object",
+      "properties": {
+        "رقم_صفحة_PDF": { "$ref": "#/$defs/pdf_page" },
+        "رقم_الصفحة": { "type": ["integer", "null"] },
+        "نوع_الصفحة": { "const": "placeholder" },
+        "placeholder": { "const": true },
+        "التصنيف": { "type": "string", "minLength": 1 },
+        "ملاحظة": { "type": "string" },
+        "بيانات": { "type": "object" }
+      },
+      "required": ["رقم_صفحة_PDF", "رقم_الصفحة", "نوع_الصفحة", "placeholder", "التصنيف"],
+      "additionalProperties": false
+    }
+  }
+}

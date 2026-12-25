@@ -1,0 +1,2545 @@
+{
+  "metadata": {
+    "source": "luzoom.pdf",
+    "title": "شرح لزوم ما لا يلزم (الجزء الأول)",
+    "author": "أبو العلاء المعري",
+    "edition": "دار المعارف بمصر — تحقيق إبراهيم الإبياري ومحمد إبراهيم سليم",
+    "total_pdf_pages": 412,
+    "pdf_to_printed_offset": 14,
+    "counts": {
+      "placeholder:غلاف_أمامي": 1,
+      "placeholder:لاصقة_مكتبة": 1,
+      "placeholder:فارغة": 11,
+      "placeholder:صفحة_عنوان": 2,
+      "placeholder:صفحة_عنوان_نصفية": 1,
+      "placeholder:علامات_مكتبة": 1,
+      "مقدمة_المحقق": 7,
+      "مقدمة_المؤلف": 48,
+      "لزومية": 331,
+      "فهرس": 6,
+      "نشرة_ناشر": 1,
+      "placeholder:بطاقة_مكتبة": 1,
+      "placeholder:غلاف_خلفي": 1
+    }
+  },
+  "pages": {
+    "1": {
+      "pdf_page": 1,
+      "type": "placeholder",
+      "subtype": "غلاف_أمامي",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "غلاف الكتاب الأمامي (كرتون) بلا نص ذي معنى"
+    },
+    "2": {
+      "pdf_page": 2,
+      "type": "placeholder",
+      "subtype": "لاصقة_مكتبة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "لاصقة مكتبة جامعة كولومبيا (نص إنجليزي قصير)"
+    },
+    "3": {
+      "pdf_page": 3,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء ممسوحة"
+    },
+    "4": {
+      "pdf_page": 4,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء ممسوحة"
+    },
+    "5": {
+      "pdf_page": 5,
+      "type": "placeholder",
+      "subtype": "صفحة_عنوان",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "صفحة العنوان: شرح لزوم ما لا يلزم، الجزء الأول، دار المعارف بمصر"
+    },
+    "6": {
+      "pdf_page": 6,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة نهاية/بطانة كرتونية"
+    },
+    "7": {
+      "pdf_page": 7,
+      "type": "placeholder",
+      "subtype": "صفحة_عنوان_نصفية",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "عنوان نصفّي: شرح لزوم ما لا يلزم — الجزء الأول"
+    },
+    "8": {
+      "pdf_page": 8,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء ممسوحة"
+    },
+    "9": {
+      "pdf_page": 9,
+      "type": "placeholder",
+      "subtype": "صفحة_عنوان",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "صفحة العنوان (نسخة أخرى): شرح لزوم ما لا يلزم، الجزء الأول"
+    },
+    "10": {
+      "pdf_page": 10,
+      "type": "placeholder",
+      "subtype": "علامات_مكتبة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "علامات رصيد مكتبة مكتوبة بالقلم الرصاص (892.78 D635 13)"
+    },
+    "11": {
+      "pdf_page": 11,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": null
+    },
+    "12": {
+      "pdf_page": 12,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": "ب"
+    },
+    "13": {
+      "pdf_page": 13,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": "ج"
+    },
+    "14": {
+      "pdf_page": 14,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": "د"
+    },
+    "15": {
+      "pdf_page": 15,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": "هـ"
+    },
+    "16": {
+      "pdf_page": 16,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": "و"
+    },
+    "17": {
+      "pdf_page": 17,
+      "type": "مقدمة_المحقق",
+      "placeholder": false,
+      "printed_page": null,
+      "printed_label": "ز"
+    },
+    "18": {
+      "pdf_page": 18,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء في نهاية المقدمات"
+    },
+    "19": {
+      "pdf_page": 19,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 5
+    },
+    "20": {
+      "pdf_page": 20,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 6
+    },
+    "21": {
+      "pdf_page": 21,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 7
+    },
+    "22": {
+      "pdf_page": 22,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 8
+    },
+    "23": {
+      "pdf_page": 23,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 9
+    },
+    "24": {
+      "pdf_page": 24,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 10
+    },
+    "25": {
+      "pdf_page": 25,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 11
+    },
+    "26": {
+      "pdf_page": 26,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 12
+    },
+    "27": {
+      "pdf_page": 27,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 13
+    },
+    "28": {
+      "pdf_page": 28,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 14
+    },
+    "29": {
+      "pdf_page": 29,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 15
+    },
+    "30": {
+      "pdf_page": 30,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 16
+    },
+    "31": {
+      "pdf_page": 31,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 17
+    },
+    "32": {
+      "pdf_page": 32,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 18
+    },
+    "33": {
+      "pdf_page": 33,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 19
+    },
+    "34": {
+      "pdf_page": 34,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 20
+    },
+    "35": {
+      "pdf_page": 35,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 21
+    },
+    "36": {
+      "pdf_page": 36,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 22
+    },
+    "37": {
+      "pdf_page": 37,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 23
+    },
+    "38": {
+      "pdf_page": 38,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 24
+    },
+    "39": {
+      "pdf_page": 39,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 25
+    },
+    "40": {
+      "pdf_page": 40,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 26
+    },
+    "41": {
+      "pdf_page": 41,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 27
+    },
+    "42": {
+      "pdf_page": 42,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 28
+    },
+    "43": {
+      "pdf_page": 43,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 29
+    },
+    "44": {
+      "pdf_page": 44,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 30
+    },
+    "45": {
+      "pdf_page": 45,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 31
+    },
+    "46": {
+      "pdf_page": 46,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 32
+    },
+    "47": {
+      "pdf_page": 47,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 33
+    },
+    "48": {
+      "pdf_page": 48,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 34
+    },
+    "49": {
+      "pdf_page": 49,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 35
+    },
+    "50": {
+      "pdf_page": 50,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 36
+    },
+    "51": {
+      "pdf_page": 51,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 37
+    },
+    "52": {
+      "pdf_page": 52,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 38
+    },
+    "53": {
+      "pdf_page": 53,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 39
+    },
+    "54": {
+      "pdf_page": 54,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 40
+    },
+    "55": {
+      "pdf_page": 55,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 41
+    },
+    "56": {
+      "pdf_page": 56,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 42
+    },
+    "57": {
+      "pdf_page": 57,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 43
+    },
+    "58": {
+      "pdf_page": 58,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 44
+    },
+    "59": {
+      "pdf_page": 59,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 45
+    },
+    "60": {
+      "pdf_page": 60,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 46
+    },
+    "61": {
+      "pdf_page": 61,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 47
+    },
+    "62": {
+      "pdf_page": 62,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 48
+    },
+    "63": {
+      "pdf_page": 63,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 49
+    },
+    "64": {
+      "pdf_page": 64,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 50
+    },
+    "65": {
+      "pdf_page": 65,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 51
+    },
+    "66": {
+      "pdf_page": 66,
+      "type": "مقدمة_المؤلف",
+      "placeholder": false,
+      "printed_page": 52
+    },
+    "67": {
+      "pdf_page": 67,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 53
+    },
+    "68": {
+      "pdf_page": 68,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 54
+    },
+    "69": {
+      "pdf_page": 69,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 55
+    },
+    "70": {
+      "pdf_page": 70,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 56
+    },
+    "71": {
+      "pdf_page": 71,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 57
+    },
+    "72": {
+      "pdf_page": 72,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 58
+    },
+    "73": {
+      "pdf_page": 73,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 59
+    },
+    "74": {
+      "pdf_page": 74,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 60
+    },
+    "75": {
+      "pdf_page": 75,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 61
+    },
+    "76": {
+      "pdf_page": 76,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 62
+    },
+    "77": {
+      "pdf_page": 77,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 63
+    },
+    "78": {
+      "pdf_page": 78,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 64
+    },
+    "79": {
+      "pdf_page": 79,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 65
+    },
+    "80": {
+      "pdf_page": 80,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 66
+    },
+    "81": {
+      "pdf_page": 81,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 67
+    },
+    "82": {
+      "pdf_page": 82,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 68
+    },
+    "83": {
+      "pdf_page": 83,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 69
+    },
+    "84": {
+      "pdf_page": 84,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 70
+    },
+    "85": {
+      "pdf_page": 85,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 71
+    },
+    "86": {
+      "pdf_page": 86,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 72
+    },
+    "87": {
+      "pdf_page": 87,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 73
+    },
+    "88": {
+      "pdf_page": 88,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 74
+    },
+    "89": {
+      "pdf_page": 89,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 75
+    },
+    "90": {
+      "pdf_page": 90,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 76
+    },
+    "91": {
+      "pdf_page": 91,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 77
+    },
+    "92": {
+      "pdf_page": 92,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 78
+    },
+    "93": {
+      "pdf_page": 93,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 79
+    },
+    "94": {
+      "pdf_page": 94,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 80
+    },
+    "95": {
+      "pdf_page": 95,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 81
+    },
+    "96": {
+      "pdf_page": 96,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 82
+    },
+    "97": {
+      "pdf_page": 97,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 83
+    },
+    "98": {
+      "pdf_page": 98,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 84
+    },
+    "99": {
+      "pdf_page": 99,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 85
+    },
+    "100": {
+      "pdf_page": 100,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 86
+    },
+    "101": {
+      "pdf_page": 101,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 87
+    },
+    "102": {
+      "pdf_page": 102,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 88
+    },
+    "103": {
+      "pdf_page": 103,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 89
+    },
+    "104": {
+      "pdf_page": 104,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 90
+    },
+    "105": {
+      "pdf_page": 105,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 91
+    },
+    "106": {
+      "pdf_page": 106,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 92
+    },
+    "107": {
+      "pdf_page": 107,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 93
+    },
+    "108": {
+      "pdf_page": 108,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 94
+    },
+    "109": {
+      "pdf_page": 109,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 95
+    },
+    "110": {
+      "pdf_page": 110,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 96
+    },
+    "111": {
+      "pdf_page": 111,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 97
+    },
+    "112": {
+      "pdf_page": 112,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 98
+    },
+    "113": {
+      "pdf_page": 113,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 99
+    },
+    "114": {
+      "pdf_page": 114,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 100
+    },
+    "115": {
+      "pdf_page": 115,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 101
+    },
+    "116": {
+      "pdf_page": 116,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 102
+    },
+    "117": {
+      "pdf_page": 117,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 103
+    },
+    "118": {
+      "pdf_page": 118,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 104
+    },
+    "119": {
+      "pdf_page": 119,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 105
+    },
+    "120": {
+      "pdf_page": 120,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 106
+    },
+    "121": {
+      "pdf_page": 121,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 107
+    },
+    "122": {
+      "pdf_page": 122,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 108
+    },
+    "123": {
+      "pdf_page": 123,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 109
+    },
+    "124": {
+      "pdf_page": 124,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 110
+    },
+    "125": {
+      "pdf_page": 125,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 111
+    },
+    "126": {
+      "pdf_page": 126,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 112
+    },
+    "127": {
+      "pdf_page": 127,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 113
+    },
+    "128": {
+      "pdf_page": 128,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 114
+    },
+    "129": {
+      "pdf_page": 129,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 115
+    },
+    "130": {
+      "pdf_page": 130,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 116
+    },
+    "131": {
+      "pdf_page": 131,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 117
+    },
+    "132": {
+      "pdf_page": 132,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 118
+    },
+    "133": {
+      "pdf_page": 133,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 119
+    },
+    "134": {
+      "pdf_page": 134,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 120
+    },
+    "135": {
+      "pdf_page": 135,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 121
+    },
+    "136": {
+      "pdf_page": 136,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 122
+    },
+    "137": {
+      "pdf_page": 137,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 123
+    },
+    "138": {
+      "pdf_page": 138,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 124
+    },
+    "139": {
+      "pdf_page": 139,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 125
+    },
+    "140": {
+      "pdf_page": 140,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 126
+    },
+    "141": {
+      "pdf_page": 141,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 127
+    },
+    "142": {
+      "pdf_page": 142,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 128
+    },
+    "143": {
+      "pdf_page": 143,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 129
+    },
+    "144": {
+      "pdf_page": 144,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 130
+    },
+    "145": {
+      "pdf_page": 145,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 131
+    },
+    "146": {
+      "pdf_page": 146,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 132
+    },
+    "147": {
+      "pdf_page": 147,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 133
+    },
+    "148": {
+      "pdf_page": 148,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 134
+    },
+    "149": {
+      "pdf_page": 149,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 135
+    },
+    "150": {
+      "pdf_page": 150,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 136
+    },
+    "151": {
+      "pdf_page": 151,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 137
+    },
+    "152": {
+      "pdf_page": 152,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 138
+    },
+    "153": {
+      "pdf_page": 153,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 139
+    },
+    "154": {
+      "pdf_page": 154,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 140
+    },
+    "155": {
+      "pdf_page": 155,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 141
+    },
+    "156": {
+      "pdf_page": 156,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 142
+    },
+    "157": {
+      "pdf_page": 157,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 143
+    },
+    "158": {
+      "pdf_page": 158,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 144
+    },
+    "159": {
+      "pdf_page": 159,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 145
+    },
+    "160": {
+      "pdf_page": 160,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 146
+    },
+    "161": {
+      "pdf_page": 161,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 147
+    },
+    "162": {
+      "pdf_page": 162,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 148
+    },
+    "163": {
+      "pdf_page": 163,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 149
+    },
+    "164": {
+      "pdf_page": 164,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 150
+    },
+    "165": {
+      "pdf_page": 165,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 151
+    },
+    "166": {
+      "pdf_page": 166,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 152
+    },
+    "167": {
+      "pdf_page": 167,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 153
+    },
+    "168": {
+      "pdf_page": 168,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 154
+    },
+    "169": {
+      "pdf_page": 169,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 155
+    },
+    "170": {
+      "pdf_page": 170,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 156
+    },
+    "171": {
+      "pdf_page": 171,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 157
+    },
+    "172": {
+      "pdf_page": 172,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 158
+    },
+    "173": {
+      "pdf_page": 173,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 159
+    },
+    "174": {
+      "pdf_page": 174,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 160
+    },
+    "175": {
+      "pdf_page": 175,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 161
+    },
+    "176": {
+      "pdf_page": 176,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 162
+    },
+    "177": {
+      "pdf_page": 177,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 163
+    },
+    "178": {
+      "pdf_page": 178,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 164
+    },
+    "179": {
+      "pdf_page": 179,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 165
+    },
+    "180": {
+      "pdf_page": 180,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 166
+    },
+    "181": {
+      "pdf_page": 181,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 167
+    },
+    "182": {
+      "pdf_page": 182,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 168
+    },
+    "183": {
+      "pdf_page": 183,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 169
+    },
+    "184": {
+      "pdf_page": 184,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 170
+    },
+    "185": {
+      "pdf_page": 185,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 171
+    },
+    "186": {
+      "pdf_page": 186,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 172
+    },
+    "187": {
+      "pdf_page": 187,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 173
+    },
+    "188": {
+      "pdf_page": 188,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 174
+    },
+    "189": {
+      "pdf_page": 189,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 175
+    },
+    "190": {
+      "pdf_page": 190,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 176
+    },
+    "191": {
+      "pdf_page": 191,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 177
+    },
+    "192": {
+      "pdf_page": 192,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 178
+    },
+    "193": {
+      "pdf_page": 193,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 179
+    },
+    "194": {
+      "pdf_page": 194,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 180
+    },
+    "195": {
+      "pdf_page": 195,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 181
+    },
+    "196": {
+      "pdf_page": 196,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 182
+    },
+    "197": {
+      "pdf_page": 197,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 183
+    },
+    "198": {
+      "pdf_page": 198,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 184
+    },
+    "199": {
+      "pdf_page": 199,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 185
+    },
+    "200": {
+      "pdf_page": 200,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 186
+    },
+    "201": {
+      "pdf_page": 201,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 187
+    },
+    "202": {
+      "pdf_page": 202,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 188
+    },
+    "203": {
+      "pdf_page": 203,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 189
+    },
+    "204": {
+      "pdf_page": 204,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 190
+    },
+    "205": {
+      "pdf_page": 205,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 191
+    },
+    "206": {
+      "pdf_page": 206,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 192
+    },
+    "207": {
+      "pdf_page": 207,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 193
+    },
+    "208": {
+      "pdf_page": 208,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 194
+    },
+    "209": {
+      "pdf_page": 209,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 195
+    },
+    "210": {
+      "pdf_page": 210,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 196
+    },
+    "211": {
+      "pdf_page": 211,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 197
+    },
+    "212": {
+      "pdf_page": 212,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 198
+    },
+    "213": {
+      "pdf_page": 213,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 199
+    },
+    "214": {
+      "pdf_page": 214,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 200
+    },
+    "215": {
+      "pdf_page": 215,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 201
+    },
+    "216": {
+      "pdf_page": 216,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 202
+    },
+    "217": {
+      "pdf_page": 217,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 203
+    },
+    "218": {
+      "pdf_page": 218,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 204
+    },
+    "219": {
+      "pdf_page": 219,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 205
+    },
+    "220": {
+      "pdf_page": 220,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 206
+    },
+    "221": {
+      "pdf_page": 221,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 207
+    },
+    "222": {
+      "pdf_page": 222,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 208
+    },
+    "223": {
+      "pdf_page": 223,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 209
+    },
+    "224": {
+      "pdf_page": 224,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 210
+    },
+    "225": {
+      "pdf_page": 225,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 211
+    },
+    "226": {
+      "pdf_page": 226,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 212
+    },
+    "227": {
+      "pdf_page": 227,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 213
+    },
+    "228": {
+      "pdf_page": 228,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 214
+    },
+    "229": {
+      "pdf_page": 229,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 215
+    },
+    "230": {
+      "pdf_page": 230,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 216
+    },
+    "231": {
+      "pdf_page": 231,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 217
+    },
+    "232": {
+      "pdf_page": 232,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 218
+    },
+    "233": {
+      "pdf_page": 233,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 219
+    },
+    "234": {
+      "pdf_page": 234,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 220
+    },
+    "235": {
+      "pdf_page": 235,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 221
+    },
+    "236": {
+      "pdf_page": 236,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 222
+    },
+    "237": {
+      "pdf_page": 237,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 223
+    },
+    "238": {
+      "pdf_page": 238,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 224
+    },
+    "239": {
+      "pdf_page": 239,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 225
+    },
+    "240": {
+      "pdf_page": 240,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 226
+    },
+    "241": {
+      "pdf_page": 241,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 227
+    },
+    "242": {
+      "pdf_page": 242,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 228
+    },
+    "243": {
+      "pdf_page": 243,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 229
+    },
+    "244": {
+      "pdf_page": 244,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 230
+    },
+    "245": {
+      "pdf_page": 245,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 231
+    },
+    "246": {
+      "pdf_page": 246,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 232
+    },
+    "247": {
+      "pdf_page": 247,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 233
+    },
+    "248": {
+      "pdf_page": 248,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 234
+    },
+    "249": {
+      "pdf_page": 249,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 235
+    },
+    "250": {
+      "pdf_page": 250,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 236
+    },
+    "251": {
+      "pdf_page": 251,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 237
+    },
+    "252": {
+      "pdf_page": 252,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 238
+    },
+    "253": {
+      "pdf_page": 253,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 239
+    },
+    "254": {
+      "pdf_page": 254,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 240
+    },
+    "255": {
+      "pdf_page": 255,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 241
+    },
+    "256": {
+      "pdf_page": 256,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 242
+    },
+    "257": {
+      "pdf_page": 257,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 243
+    },
+    "258": {
+      "pdf_page": 258,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 244
+    },
+    "259": {
+      "pdf_page": 259,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 245
+    },
+    "260": {
+      "pdf_page": 260,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 246
+    },
+    "261": {
+      "pdf_page": 261,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 247
+    },
+    "262": {
+      "pdf_page": 262,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 248
+    },
+    "263": {
+      "pdf_page": 263,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 249
+    },
+    "264": {
+      "pdf_page": 264,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 250
+    },
+    "265": {
+      "pdf_page": 265,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 251
+    },
+    "266": {
+      "pdf_page": 266,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 252
+    },
+    "267": {
+      "pdf_page": 267,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 253
+    },
+    "268": {
+      "pdf_page": 268,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 254
+    },
+    "269": {
+      "pdf_page": 269,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 255
+    },
+    "270": {
+      "pdf_page": 270,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 256
+    },
+    "271": {
+      "pdf_page": 271,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 257
+    },
+    "272": {
+      "pdf_page": 272,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 258
+    },
+    "273": {
+      "pdf_page": 273,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 259
+    },
+    "274": {
+      "pdf_page": 274,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 260
+    },
+    "275": {
+      "pdf_page": 275,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 261
+    },
+    "276": {
+      "pdf_page": 276,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 262
+    },
+    "277": {
+      "pdf_page": 277,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 263
+    },
+    "278": {
+      "pdf_page": 278,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 264
+    },
+    "279": {
+      "pdf_page": 279,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 265
+    },
+    "280": {
+      "pdf_page": 280,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 266
+    },
+    "281": {
+      "pdf_page": 281,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 267
+    },
+    "282": {
+      "pdf_page": 282,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 268
+    },
+    "283": {
+      "pdf_page": 283,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 269
+    },
+    "284": {
+      "pdf_page": 284,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 270
+    },
+    "285": {
+      "pdf_page": 285,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 271
+    },
+    "286": {
+      "pdf_page": 286,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 272
+    },
+    "287": {
+      "pdf_page": 287,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 273
+    },
+    "288": {
+      "pdf_page": 288,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 274
+    },
+    "289": {
+      "pdf_page": 289,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 275
+    },
+    "290": {
+      "pdf_page": 290,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 276
+    },
+    "291": {
+      "pdf_page": 291,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 277
+    },
+    "292": {
+      "pdf_page": 292,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 278
+    },
+    "293": {
+      "pdf_page": 293,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 279
+    },
+    "294": {
+      "pdf_page": 294,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 280
+    },
+    "295": {
+      "pdf_page": 295,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 281
+    },
+    "296": {
+      "pdf_page": 296,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 282
+    },
+    "297": {
+      "pdf_page": 297,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 283
+    },
+    "298": {
+      "pdf_page": 298,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 284
+    },
+    "299": {
+      "pdf_page": 299,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 285
+    },
+    "300": {
+      "pdf_page": 300,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 286
+    },
+    "301": {
+      "pdf_page": 301,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 287
+    },
+    "302": {
+      "pdf_page": 302,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 288
+    },
+    "303": {
+      "pdf_page": 303,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 289
+    },
+    "304": {
+      "pdf_page": 304,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 290
+    },
+    "305": {
+      "pdf_page": 305,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 291
+    },
+    "306": {
+      "pdf_page": 306,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 292
+    },
+    "307": {
+      "pdf_page": 307,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 293
+    },
+    "308": {
+      "pdf_page": 308,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 294
+    },
+    "309": {
+      "pdf_page": 309,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 295
+    },
+    "310": {
+      "pdf_page": 310,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 296
+    },
+    "311": {
+      "pdf_page": 311,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 297
+    },
+    "312": {
+      "pdf_page": 312,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 298
+    },
+    "313": {
+      "pdf_page": 313,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 299
+    },
+    "314": {
+      "pdf_page": 314,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 300
+    },
+    "315": {
+      "pdf_page": 315,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 301
+    },
+    "316": {
+      "pdf_page": 316,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 302
+    },
+    "317": {
+      "pdf_page": 317,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 303
+    },
+    "318": {
+      "pdf_page": 318,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 304
+    },
+    "319": {
+      "pdf_page": 319,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 305
+    },
+    "320": {
+      "pdf_page": 320,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 306
+    },
+    "321": {
+      "pdf_page": 321,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 307
+    },
+    "322": {
+      "pdf_page": 322,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 308
+    },
+    "323": {
+      "pdf_page": 323,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 309
+    },
+    "324": {
+      "pdf_page": 324,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 310
+    },
+    "325": {
+      "pdf_page": 325,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 311
+    },
+    "326": {
+      "pdf_page": 326,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 312
+    },
+    "327": {
+      "pdf_page": 327,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 313
+    },
+    "328": {
+      "pdf_page": 328,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 314
+    },
+    "329": {
+      "pdf_page": 329,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 315
+    },
+    "330": {
+      "pdf_page": 330,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 316
+    },
+    "331": {
+      "pdf_page": 331,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 317
+    },
+    "332": {
+      "pdf_page": 332,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 318
+    },
+    "333": {
+      "pdf_page": 333,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 319
+    },
+    "334": {
+      "pdf_page": 334,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 320
+    },
+    "335": {
+      "pdf_page": 335,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 321
+    },
+    "336": {
+      "pdf_page": 336,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 322
+    },
+    "337": {
+      "pdf_page": 337,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 323
+    },
+    "338": {
+      "pdf_page": 338,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 324
+    },
+    "339": {
+      "pdf_page": 339,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 325
+    },
+    "340": {
+      "pdf_page": 340,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 326
+    },
+    "341": {
+      "pdf_page": 341,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 327
+    },
+    "342": {
+      "pdf_page": 342,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 328
+    },
+    "343": {
+      "pdf_page": 343,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 329
+    },
+    "344": {
+      "pdf_page": 344,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 330
+    },
+    "345": {
+      "pdf_page": 345,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 331
+    },
+    "346": {
+      "pdf_page": 346,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 332
+    },
+    "347": {
+      "pdf_page": 347,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 333
+    },
+    "348": {
+      "pdf_page": 348,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 334
+    },
+    "349": {
+      "pdf_page": 349,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 335
+    },
+    "350": {
+      "pdf_page": 350,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 336
+    },
+    "351": {
+      "pdf_page": 351,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 337
+    },
+    "352": {
+      "pdf_page": 352,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 338
+    },
+    "353": {
+      "pdf_page": 353,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 339
+    },
+    "354": {
+      "pdf_page": 354,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 340
+    },
+    "355": {
+      "pdf_page": 355,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 341
+    },
+    "356": {
+      "pdf_page": 356,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 342
+    },
+    "357": {
+      "pdf_page": 357,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 343
+    },
+    "358": {
+      "pdf_page": 358,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 344
+    },
+    "359": {
+      "pdf_page": 359,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 345
+    },
+    "360": {
+      "pdf_page": 360,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 346
+    },
+    "361": {
+      "pdf_page": 361,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 347
+    },
+    "362": {
+      "pdf_page": 362,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 348
+    },
+    "363": {
+      "pdf_page": 363,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 349
+    },
+    "364": {
+      "pdf_page": 364,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 350
+    },
+    "365": {
+      "pdf_page": 365,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 351
+    },
+    "366": {
+      "pdf_page": 366,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 352
+    },
+    "367": {
+      "pdf_page": 367,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 353
+    },
+    "368": {
+      "pdf_page": 368,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 354
+    },
+    "369": {
+      "pdf_page": 369,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 355
+    },
+    "370": {
+      "pdf_page": 370,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 356
+    },
+    "371": {
+      "pdf_page": 371,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 357
+    },
+    "372": {
+      "pdf_page": 372,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 358
+    },
+    "373": {
+      "pdf_page": 373,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 359
+    },
+    "374": {
+      "pdf_page": 374,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 360
+    },
+    "375": {
+      "pdf_page": 375,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 361
+    },
+    "376": {
+      "pdf_page": 376,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 362
+    },
+    "377": {
+      "pdf_page": 377,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 363
+    },
+    "378": {
+      "pdf_page": 378,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 364
+    },
+    "379": {
+      "pdf_page": 379,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 365
+    },
+    "380": {
+      "pdf_page": 380,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 366
+    },
+    "381": {
+      "pdf_page": 381,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 367
+    },
+    "382": {
+      "pdf_page": 382,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 368
+    },
+    "383": {
+      "pdf_page": 383,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 369
+    },
+    "384": {
+      "pdf_page": 384,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 370
+    },
+    "385": {
+      "pdf_page": 385,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 371
+    },
+    "386": {
+      "pdf_page": 386,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 372
+    },
+    "387": {
+      "pdf_page": 387,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 373
+    },
+    "388": {
+      "pdf_page": 388,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 374
+    },
+    "389": {
+      "pdf_page": 389,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 375
+    },
+    "390": {
+      "pdf_page": 390,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 376
+    },
+    "391": {
+      "pdf_page": 391,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 377
+    },
+    "392": {
+      "pdf_page": 392,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 378
+    },
+    "393": {
+      "pdf_page": 393,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 379
+    },
+    "394": {
+      "pdf_page": 394,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 380
+    },
+    "395": {
+      "pdf_page": 395,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 381
+    },
+    "396": {
+      "pdf_page": 396,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 382
+    },
+    "397": {
+      "pdf_page": 397,
+      "type": "لزومية",
+      "placeholder": false,
+      "printed_page": 383
+    },
+    "398": {
+      "pdf_page": 398,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء بعد نهاية الجزء الأول"
+    },
+    "399": {
+      "pdf_page": 399,
+      "type": "فهرس",
+      "placeholder": false,
+      "printed_page": 385,
+      "note": "أول صفحة فهرس بلا رقم صفحة مطبوع ظاهر (التقدير 385)"
+    },
+    "400": {
+      "pdf_page": 400,
+      "type": "فهرس",
+      "placeholder": false,
+      "printed_page": 386
+    },
+    "401": {
+      "pdf_page": 401,
+      "type": "فهرس",
+      "placeholder": false,
+      "printed_page": 387
+    },
+    "402": {
+      "pdf_page": 402,
+      "type": "فهرس",
+      "placeholder": false,
+      "printed_page": 388
+    },
+    "403": {
+      "pdf_page": 403,
+      "type": "فهرس",
+      "placeholder": false,
+      "printed_page": 389
+    },
+    "404": {
+      "pdf_page": 404,
+      "type": "فهرس",
+      "placeholder": false,
+      "printed_page": 390
+    },
+    "405": {
+      "pdf_page": 405,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء بعد الفهرس"
+    },
+    "406": {
+      "pdf_page": 406,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء بعد الفهرس"
+    },
+    "407": {
+      "pdf_page": 407,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء قبل صفحة الناشر"
+    },
+    "408": {
+      "pdf_page": 408,
+      "type": "نشرة_ناشر",
+      "placeholder": false,
+      "printed_page": null
+    },
+    "409": {
+      "pdf_page": 409,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء قبل بطاقة المكتبة"
+    },
+    "410": {
+      "pdf_page": 410,
+      "type": "placeholder",
+      "subtype": "فارغة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "ورقة بيضاء قبل بطاقة المكتبة"
+    },
+    "411": {
+      "pdf_page": 411,
+      "type": "placeholder",
+      "subtype": "بطاقة_مكتبة",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "جيب/بطاقة استعارة مكتبة مع باركود وختم تاريخ"
+    },
+    "412": {
+      "pdf_page": 412,
+      "type": "placeholder",
+      "subtype": "غلاف_خلفي",
+      "placeholder": true,
+      "printed_page": null,
+      "note": "الغلاف الخلفي (كرتون)"
+    }
+  }
+}
