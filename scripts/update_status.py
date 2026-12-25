@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE_PATH = ROOT / "data" / "state.json"
 CFG_PATH = ROOT / "config" / "pages.json"
+ASSIGNMENT_PATH = ROOT / "config" / "assignment.json"
 OUT = ROOT / "docs" / "STATUS.md"
 
 SECTIONS = [
@@ -48,6 +49,7 @@ def ranges(nums: list[int]) -> str:
 def main() -> None:
     state = json.loads(STATE_PATH.read_text(encoding="utf-8"))
     cfg = json.loads(CFG_PATH.read_text(encoding="utf-8"))
+    assign = json.loads(ASSIGNMENT_PATH.read_text(encoding="utf-8")) if ASSIGNMENT_PATH.exists() else {}
     pages = state["pages"]
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     lines: list[str] = []
@@ -55,6 +57,9 @@ def main() -> None:
     lines.append("")
     lines.append(f"_آخر تحديث: {now}_")
     lines.append("")
+    if assign.get("paused"):
+        lines.append("> **⏸️ متوقف مؤقتًا:** " + assign.get("pause_reason", "الاستخراج متوقف مؤقتًا.") + " راجع `docs/DECISIONS.md`.")
+        lines.append("")
     lines.append("## ملخص")
     lines.append("")
     status_counts = Counter(e.get("status", "?") for e in pages.values())
@@ -62,6 +67,8 @@ def main() -> None:
     lines.append(f"- منجزة: **{state['summary'].get('done', 0)}**")
     lines.append(f"- حالات: " + "، ".join(f"`{k}`: {v}" for k, v in sorted(status_counts.items())))
     lines.append(f"- مراجَعة: **{state['summary'].get('reviewed', 0)}**")
+    if assign.get("poem", {}).get("model"):
+        lines.append(f"- نموذج الاستخراج (شعر): `{assign['poem']['model']}`؛ (نثر): `{assign.get('text', {}).get('model')}`؛ (مراجعة): `{assign.get('review', {}).get('model')}`")
     by_model = state["summary"].get("by_model") or {}
     if by_model:
         lines.append("- حسب النموذج: " + "، ".join(f"`{k}`: {v}" for k, v in sorted(by_model.items(), key=lambda x: -x[1])))

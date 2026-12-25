@@ -1,6 +1,8 @@
 # حالة المشروع — The_Luzumiyat
 
-_آخر تحديث: 2026-12-25 11:40 UTC_
+_آخر تحديث: 2026-12-25 12:54 UTC_
+
+> **⏸️ متوقف مؤقتًا:** خدمة صور NVIDIA Free Endpoint معطلة مؤقتًا (HTTP 503: content safety screening is temporarily unavailable)؛ أُوقف الـ VM في 2026-12-25 بانتظار العودة. راجع `docs/DECISIONS.md`.
 
 ## ملخص
 
@@ -8,6 +10,7 @@ _آخر تحديث: 2026-12-25 11:40 UTC_
 - منجزة: **19**
 - حالات: `pending`: 393، `placeholder`: 19
 - مراجَعة: **0**
+- نموذج الاستخراج (شعر): `qwen/qwen4-35b-a3b`؛ (نثر): `nvidia/nemotron-3.5-super-vl-120b-a12b`؛ (مراجعة): `nvidia/nemotron-3.5-super-vl-120b-a12b`
 
 ## التقدم حسب القسم
 

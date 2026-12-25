@@ -7,6 +7,8 @@
 
 ## حالة خدمة NVIDIA — عطل مؤقت (مهم)
 
+> **⏸️ إيقاف مؤقت (2026-12-25):** تقرر إيقاف الـ VM مؤقتًا بانتظار عودة خدمة صور NVIDIA. كل الملفات والحالة مدفوعة إلى GitHub، والقرارات موثقة في [`docs/DECISIONS.md`](docs/DECISIONS.md) مع قائمة الاستئناف. لا توجد أي صفحات محتوى مستخرجة بعد (19 placeholder فقط).
+
 - منذ **19 ديسمبر 2026** تعاني خدمة NVIDIA المجانية للمدخلات البصرية من عطل: **كل طلب يحتوي صورة (أو فيديو) يرجع `HTTP 503`** برسالة `content safety screening is temporarily unavailable`، بينما الطلبات النصية تعمل.
 - أكد فريق NVIDIA في [منتدى المطورين](https://forums.developer.nvidia.com/t/all-vision-models-return-503-content-safety-screening-is-temporarily-unavailable-text-works/393346) أن المشكلة معروفة وأن الفريق يعمل عليها، دون موعد محدد للإصلاح (تزامنًا مع العطل).
 - ينطبق العطل على `integrate.api.nvidia.com` وعلى [build.nvidia.com](https://build.nvidia.com) وعلى عدة نماذج في آن واحد (Qwen4، Nemotron 3.5 Super VL، Nemotron 3 Nano Omni، Inkling...)، مهما كان حجم الصورة أو مصدرها. تفاصيل المراجع في [`docs/MODELS.md`](docs/MODELS.md).
@@ -61,7 +63,7 @@ data/state.json          حالة التقدم والمراجعة (للاستئ�
 data/book.json           التجميع النهائي (يُبنى من الصفحات)
 benchmark/               نتائج اختبار النماذج على صفحة العينة 115 (101) وسجل الفحص
 scripts/                 أدوات التحويل والتحقق والمراجعة والدفع
-docs/                    توثيق المنهجية والنتائج وحالة المشروع
+docs/                    التوثيق: DECISIONS.md (سجل القرارات)، MODELS.md (النماذج والعطل)، STATUS.md (الحالة)، سجل الفحص
 sample/                  العينة المرجعية من Gemini 4 (ground truth)
 luzoom.pdf               المصدر الممسوح
 nvidia_free_models.json  قائمة النماذج المجانية (مرجع)
@@ -107,6 +109,16 @@ python scripts/build_book.py               # data/book.json
 - [x] خريطة الصفحات (412 صفحة) و19 placeholder + state
 - [x] المخطط + prompts الاستخراج والمراجعة
 - [x] خط الأنابيب: extract / review / validate / build_book / probe / status (جاهز للعمل)
+- [x] توثيق القرارات في `docs/DECISIONS.md` + لقطة سجل الفحص + وسم `v0.1-pre-outage`
 - [ ] اختبار نماذج NVIDIA واختيار الأفضل (متوقف على عودة خدمة الصور من NVIDIA — 503)
 - [ ] استخراج الصفحات (كل 20 صفحة push)
 - [ ] المراجعة الآلية والعشوائية ثم التجميع النهائي `data/book.json`
+
+## الاستئناف بعد إيقاف الـ VM
+
+1. تشغيل الـ VM ثم: `git pull` و`pip install -r requirements.txt` وضبط `NVIDIA_API_KEY`.
+2. `python scripts/probe_nvidia.py --once`؛ إن عادت الخدمة شغّل `benchmark` وثبّت النماذج في `config/assignment.json` (واجعل `"paused": false`).
+3. `python scripts/extract.py --pages 11-30` ثم `python scripts/extract.py --all --workers 3`.
+4. `python scripts/review.py --random 10 --seed 101` ثم `--warned`، وأخيرًا `python scripts/build_book.py`.
+
+التفاصيل الكاملة في [`docs/DECISIONS.md`](docs/DECISIONS.md) (القسم 10).

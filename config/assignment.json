@@ -1,5 +1,7 @@
 {
   "backend": "nvidia",
+  "paused": true,
+  "pause_reason": "خدمة صور NVIDIA Free Endpoint معطلة مؤقتًا (HTTP 503: content safety screening is temporarily unavailable)؛ أُوقف الـ VM في 2026-12-25 بانتظار العودة.",
   "note": "المصدر الوحيد المعتمد هو NVIDIA Free Endpoint. الاختيار أدناه مبدئي إلى أن تُستأنف خدمة الصور وتُجرى المقارنة على صفحة العينة.",
   "poem": {
     "model": "qwen/qwen4-35b-a3b",
